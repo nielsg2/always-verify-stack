@@ -1,0 +1,26 @@
+{
+  "title": "The Always Verify Stack — A matched three-layer set for governing multi-agent, multi-vendor AI",
+  "description": "An umbrella overview tying together three openly published specifications — CogStack (orchestration and persistent cognition), AIDL (machine-readable governance grammar), and EthicalSwarm (ethical perimeter and ethical inheritance) — into one Zero Trust stack for governing multi-agent, multi-vendor AI. Published openly as a contribution and as prior art under the MIT License.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "creators": [
+    { "name": "Goldstein, Niels", "affiliation": "Independent" }
+  ],
+  "keywords": [
+    "AI governance",
+    "agentic AI",
+    "AI safety",
+    "multi-agent systems",
+    "Zero Trust",
+    "policy as code",
+    "agent reputation",
+    "LLM orchestration"
+  ],
+  "related_identifiers": [
+    { "relation": "hasPart", "identifier": "10.5281/zenodo.20498616", "scheme": "doi" },
+    { "relation": "hasPart", "identifier": "10.5281/zenodo.20529670", "scheme": "doi" },
+    { "relation": "hasPart", "identifier": "10.5281/zenodo.20529673", "scheme": "doi" }
+  ]
+}

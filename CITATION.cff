@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+title: "The Always Verify Stack — A matched three-layer set for governing multi-agent, multi-vendor AI"
+message: If you use or reference this work, please cite it.
+type: software
+authors:
+  - family-names: Goldstein
+    given-names: Niels
+    affiliation: Independent
+repository-code: https://github.com/nielsg2/always-verify-stack
+abstract: >-
+  An umbrella overview tying together three openly published specifications —
+  CogStack (orchestration and persistent cognition), AIDL (machine-readable
+  governance grammar), and EthicalSwarm (ethical perimeter and ethical
+  inheritance) — into one Zero Trust stack for governing multi-agent,
+  multi-vendor AI. Published openly as a contribution and as prior art.
+keywords:
+  - AI governance
+  - agentic AI
+  - AI safety
+  - multi-agent systems
+  - Zero Trust
+  - LLM orchestration
+license: MIT
+version: 1.0.0
+date-released: 2026-06-15
+references:
+  - type: software
+    title: "AIDL — AI Directive Language"
+    authors:
+      - family-names: Goldstein
+        given-names: Niels
+    doi: 10.5281/zenodo.20498616
+    repository-code: https://github.com/nielsg2/aidl-spec
+  - type: software
+    title: "CogStack — Persistent AI Cognition and Multi-Vendor Cognitive Stacking"
+    authors:
+      - family-names: Goldstein
+        given-names: Niels
+    doi: 10.5281/zenodo.20529670
+    repository-code: https://github.com/nielsg2/cogstack-spec
+  - type: software
+    title: "EthicalSwarm — A Governance Framework for Ethically-Bound Multi-Agent Systems"
+    authors:
+      - family-names: Goldstein
+        given-names: Niels
+    doi: 10.5281/zenodo.20529673
+    repository-code: https://github.com/nielsg2/ethicalswarm-spec
